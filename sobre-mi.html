@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About me — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<span data-title="nav.about" hidden></span>
+
+<header class="nav">
+  <div class="wrap wide">
+    <a class="brand" href="index.html"><span class="brand-mark" data-site="iniciales">[I]</span><span data-site="nombre">[Your Name]</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="btn" href="sobre-mi.html" aria-current="page" data-i18n="nav.about">About me</a>
+      <a class="btn" href="index.html#proyectos" data-i18n="nav.projects">Projects</a>
+      <a class="btn btn-fill" href="contacto.html" style="margin-left:8px" data-i18n="nav.cta">Contact me</a>
+      <button class="btn lang-btn" type="button" aria-label="Cambiar a español"><span data-l="en" class="on">EN</span><span data-l="es">ES</span></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap wide about">
+  <!-- Columna fija: foto + datos rápidos -->
+  <aside class="about-side">
+    <div class="card about-card rise">
+      <!-- Cambia este div por: <img src="assets/foto.jpg" alt="Your Name"> -->
+      <div class="ph about-photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+        <span data-i18n="about.photo">Your photo (portrait 4:5)</span>
+      </div>
+      <div class="about-id">
+        <h1 data-site="nombre">[Your Name]</h1>
+        <p class="muted" data-i18n="about.role">[Game producer · Developer]</p>
+      </div>
+      <div class="about-actions">
+        <a class="btn btn-fill" data-cv href="#">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+          <span data-i18n="about.cv">Download CV</span>
+        </a>
+        <a class="btn btn-outline" href="contacto.html" data-i18n="about.write">Write to me</a>
+      </div>
+      <div class="about-links" id="redes"></div>
+    </div>
+  </aside>
+
+  <!-- Columna de contenido -->
+  <div class="about-main">
+    <section class="about-intro rise d1">
+      <p class="label" data-i18n="about.label">About me</p>
+      <p class="about-lead" data-i18n="about.p1">[Paragraph 1]</p>
+      <div class="about-cols">
+        <p data-i18n="about.p2">[Paragraph 2]</p>
+        <p data-i18n="about.p3">[Paragraph 3]</p>
+      </div>
+    </section>
+
+    <div class="about-stats reveal" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+      <div><p class="stat">04</p><p class="label" data-i18n="stat.projects">Projects</p></div>
+      <div><p class="stat">01</p><p class="label" data-i18n="stat.jams">Game jams</p></div>
+      <div><p class="stat">01</p><p class="label" data-i18n="stat.years">Years making games</p></div>
+    </div>
+
+    <section class="about-block">
+      <div class="block-head"><p class="label" data-i18n="what.label">What I do</p><h2 data-i18n="what.title">Two hats, one game.</h2></div>
+      <div class="hats">
+        <div class="card hat reveal">
+          <span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
+          <div><h3 data-i18n="what.dev">Developer</h3><p class="muted" data-i18n="what.devText">[What you build]</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-block">
+      <div class="block-head"><p class="label" data-i18n="exp.label">Experience</p></div>
+      <ol class="timeline">
+        <li class="reveal"><span class="when" data-i18n="exp.when1">2025 – Present</span><div><b data-i18n="exp.role">[Role]</b><small data-i18n="exp.company">[Company]</small></div></li>
+        <li class="reveal"><span class="when" data-i18n="exp.when2">2026 – Present</span><div><b data-i18n="exp.study">[Studies]</b><small data-i18n="exp.school">[School]</small></div></li>
+      </ol>
+    </section>
+
+    <section class="about-block two-mini">
+      <div class="reveal">
+        <p class="label" data-i18n="tools.label">Tools</p>
+        <div class="chips"><span class="badge badge-solid">Unreal Engine</span><span class="badge">C++</span><span class="badge">Blueprints</span></div>
+      </div>
+      <div class="reveal">
+        <p class="label" data-i18n="skills.label">Skills</p>
+        <div class="chips"><span class="badge" data-i18n="skill.gameplay">Gameplay programming</span><span class="badge" data-i18n="skill.qa">QA &amp; testing</span><span class="badge" data-i18n="skill.docs">Documentation</span><span class="badge" data-i18n="skill.team">Teamwork</span><span class="badge" data-i18n="skill.problem">Problem solving</span></div>
+      </div>
+    </section>
+
+    <section class="about-block">
+      <div class="card outside reveal">
+        <p class="label" data-i18n="outside.label">Outside of code</p>
+        <p data-i18n="outside.text">[Hobbies]</p>
+      </div>
+    </section>
+
+    <section class="about-cta reveal">
+      <div>
+        <h2 data-i18n="cta.title">Want to see what I've made?</h2>
+        <p class="muted" data-i18n="cta.lead">Check out my projects or send me an email.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <a class="btn btn-fill" href="index.html#proyectos"><span data-i18n="cta.btn">See projects</span>
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-outline" data-mailto href="#" data-site="correo">[you@email.com]</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="wrap wide footer">
+  <span>© <span data-year></span> <span data-site="nombre"></span></span>
+  <a href="index.html" data-i18n="footer.home">Back to home</a>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

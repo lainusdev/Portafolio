@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — Game Producer &amp; Developer</title>
+<meta name="description" content="Game producer and developer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="nav nav-over" id="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark" data-site="iniciales">[I]</span><span data-site="nombre">[Your Name]</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="btn" href="sobre-mi.html" data-i18n="nav.about">About me</a>
+      <a class="btn" href="#proyectos" data-i18n="nav.projects">Projects</a>
+      <a class="btn btn-fill nav-cta" href="contacto.html" style="margin-left:8px" data-i18n="nav.cta">Contact me</a>
+      <button class="btn lang-btn" type="button" aria-label="Cambiar a español"><span data-l="en" class="on">EN</span><span data-l="es">ES</span></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO con video de fondo -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="scroll-dim" aria-hidden="true"></div>
+    <div class="hero-body">
+      <h1 class="rise d1" data-i18n="hero.title">Game producer and developer.</h1>
+      <p class="rise d2" data-i18n="hero.lead">[Hi, I'm Your Name.]</p>
+    </div>
+  </section>
+
+  <!-- Hoja clara que sube sobre el video -->
+  <div class="sheet">
+    <!-- PROYECTOS -->
+    <section class="wrap" id="proyectos" style="padding-top:72px">
+      <div class="sec-head">
+        <h2 class="h-section" data-i18n="proj.title">Projects</h2>
+        <p class="label" data-i18n="proj.hint">Hover to see gameplay</p>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <!-- Ir a contacto -->
+    <section class="wrap" style="padding-top:96px">
+      <a class="home-cta reveal" href="contacto.html">
+        <div>
+          <p class="label" data-i18n="contact.label">Contact</p>
+          <h2 data-i18n="contact.title">Want to make a game together?</h2>
+          <p data-i18n="home.ctaLead">Let's talk — I'd love to hear about your project.</p>
+        </div>
+        <span class="btn btn-light"><span data-i18n="nav.cta">Contact me</span>
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+    </section>
+
+    <footer class="wrap footer">
+      <span>© <span data-year></span> <span data-site="nombre"></span></span>
+      <a href="#hero" data-i18n="footer.top">Back to top ↑</a>
+    </footer>
+  </div>
+</main>
+
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

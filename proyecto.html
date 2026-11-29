@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap wide">
+    <a class="brand" href="index.html"><span class="brand-mark" data-site="iniciales">[I]</span><span data-site="nombre">[Your Name]</span></a>
+    <div class="nav-right">
+      <button class="btn lang-btn" type="button" aria-label="Cambiar a español"><span data-l="en" class="on">EN</span><span data-l="es">ES</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- El contenido se arma desde js/data.js según el #id del link (ej. proyecto.html#proyecto-1) -->
+<main class="wrap wide" id="proyecto" style="padding-top:28px"></main>
+
+<footer class="wrap wide footer">
+  <span>© <span data-year></span> <span data-site="nombre"></span></span>
+  <a data-mailto href="#" data-site="correo"></a>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
